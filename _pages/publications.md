@@ -4,11 +4,7 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-You can find a complete list of my publications on [my Google Scholar profile](https://scholar.google.com/citations?hl=en&user=HZIrgUUAAAAJ)
-
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+Peer-reviewed publications, most recent first. My work is also on [Google Scholar](https://scholar.google.com/citations?user=HZIrgUUAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0002-2417-3331).
 
 {% include base_path %}
 

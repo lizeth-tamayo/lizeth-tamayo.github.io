@@ -8,15 +8,17 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! My name is Lizeth Tamayo, I am a 4th year Ph.D Candidate in genetic epidemiology in the Department of Public Health Sciences at the University of Chicago. 
+I'm a computational biologist bridging high-dimensional molecular data and oncology drug development. I specialize in turning multimodal sequencing and real-world evidence (RWE) into actionable clinical and biomarker strategies.
 
-My Research 
+At Tempus AI I serve as the embedded Early Data Science Lead for AstraZeneca, where I help shape biomarker strategy, patient selection, and clinical development across their oncology portfolio. I also build the infrastructure that makes high-dimensional data usable at scale, from Model Context Protocol (MCP) servers and AI agent skills to spatial transcriptomics, and I test how well AI agents handle real biomedical analysis before their output reaches a decision.
+
+I hold a PhD in Genetic Epidemiology from the University of Chicago, where my research focused on the genetic architecture of arsenic metabolism and toxicity in Bangladesh. Before and alongside that, I spent seven years studying breast cancer genetics in Latina and Indigenous American populations with collaborators in Lima, Peru. That work directly informs my commitment to health equity and representation in translational research.
+
+What I work on
 ======
-My research focuses on the interplay between genetic and environmental factors and their impact on complex disease risk in a low-resource and understudied population. 
+* **Translational oncology:** target and biomarker characterization, patient selection, real-world outcomes, regulatory-supporting analyses
+* **Multimodal data:** sequencing, spatial transcriptomics, and clinical real-world data
+* **AI for scientific analysis:** MCP servers, agent skills, and evaluating agent-written analyses for the methodological errors that matter in biomedicine
+* **Genetic epidemiology:** causal inference, survival analysis, and gene-environment interaction
 
-My research goals are focused on studying chronic diseases that have a substantial public health burden. My goals are to investigate the effects of genetic variation and their connection to environmental and social determinants of health and to leverage this knowledge to alleviate cancer disparities, focusing on understudied and underserved populations. 
-
-Education 
-======
-I received my MPH with a concentration in Epidemiology from the University of Illinois at Chicago School of Public Health and my B.A. in Biochemistry and French from Augustana College. 
-
+See my [publications](/publications/), [CV](/cv/), or find me on [LinkedIn](https://www.linkedin.com/in/lizethtamayo).

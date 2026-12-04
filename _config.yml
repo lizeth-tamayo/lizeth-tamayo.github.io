@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Lizeth I Tamayo, MPH"
+title                    : "Lizeth I. Tamayo, PhD"
 title_separator          : "-"
-name                     : &name "Lizeth I Tamayo, MPH"
-description              : &description "PhD Candidate in genetic epidemiology at the University of Chicago"
+name                     : &name "Lizeth I. Tamayo, PhD"
+description              : &description "Computational biologist in oncology drug development, working across multimodal sequencing, real-world data, and AI tooling"
 url                      : https://lizeth-tamayo.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lizeth-tamayo.github.io"
@@ -80,11 +80,11 @@ analytics:
 
 # Site Author
 author:
-  name             : "Lizeth I Tamayo, MPH"
+  name             : "Lizeth I. Tamayo, PhD"
   avatar           : "Tamayo_Lizeth_square.jpeg"
-  bio              : "PhD Candiate in Genetic Epidemiology at The University of Chicago"
+  bio              : "Computational Biologist, oncology drug development"
   location         : "Chicago, IL"
-  employer         :
+  employer         : "Tempus AI"
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=HZIrgUUAAAAJ&hl=en"
   email            :
@@ -96,7 +96,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : 
+  github           : "lizeth-tamayo"
   google_plus      :
   keybase          :
   instagram        :
@@ -109,7 +109,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "LizethITamayo"
+  twitter          :
   vine             :
   weibo            :
   xing             :
